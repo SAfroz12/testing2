@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing: border-box;
+    }
+    body{
+font-family: Arial, Helvetica, sans-serif;
+background-color:white;
+    }
+.container{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+background-color: black;
+padding:5px;
+}
+.logo{
+color:orange;
+font-weight: bold;
+font-size: 28px;
+padding:14px;
+margin-left:30px;
+}
+.navlinks {
+    display:flex;
+    justify-content: center;
+align-items: center;
+gap:22px;
+}
+
+.navlinks a{
+    font-size: 18px;
+    color: white;
+    text-decoration: none;
+}
+.navlinks a:hover{
+    color:orange;
+}
+.btn1{
+    padding:10px;
+    margin-right: 45px;
+    border-radius: 10px;
+    padding:13px;
+    padding-left: 20px;
+    padding-right: 20px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-weight: bold;
+    /* width: 30px; */
+    background-color:#FCB045 ;
+
+}
+.btn1:hover{
+   
+background-color:orangered;
+cursor: pointer;
+border-radius: none;
+}
+ .hero {
+background: linear-gradient(to right,#2A7B9B,#57C785);
+text-align: center;
+color: white;
+padding:100px;
+}
+.hero-content h1{
+font-size: 50px;
+}
+.hero-content p{
+    font-size: 20px;
+    margin-top: 20px;
+}
+
+.btn2{
+      margin-top: 35px;
+    padding-left:20px 20px;
+    border: none;
+    font-weight: bold;
+border-radius: 10px;
+    padding: 20px;
+     background-color:#FCB045 ;
+     /* transition: background-color,transform 0.5s ease-in; */
+     transition: background-color 0.5s ease-in, transform 0.5s ease-in;
+     cursor: pointer;
+}
+.btn2:hover{
+    background-color: blue;
+    color: white;
+    transform: scaleX(1.5)   translate(100px);
+}
+
+.container2{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    margin-top:50px;
+    text-align: center;
+    gap:20px;
+}
+.text1 h3{
+    margin-top: 25px;
+    color: var(--mustard);
+}
+.text1{
+ box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    border-radius: 10px;
+    width: 270px;
+    height: 120px;
+}
+.text1 p{
+    margin-left:10px;
+    margin-top: 15px;
+    margin-right: 10px;
+    
+}
+
+.text2 h3{
+    margin-top: 25px;
+    color: orchid;
+}
+.text2{
+ box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    border-radius: 10px;
+    width: 270px;
+    height: 120px;
+}
+.text2 p{
+    margin-left:10px;
+    margin-top: 15px;
+    margin-right: 10px;
+    
+}
+
+.text3 h3{
+    margin-top: 25px;
+    color: orchid;
+}
+.text3{
+ box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    border-radius: 10px;
+    width: 270px;
+    height: 120px;
+}
+.text3 p{
+    margin-left:10px;
+    margin-top: 15px;
+    margin-right: 10px;
+    
+}
+.love{
+display: flex;
+justify-content: center;
+align-items: center;
+margin-top: 45px;
+background-color: black;
+height: 60px;
+
+}
+.love h4{
+    color:white;
+    font-size: 15px;
+    font-weight: none;
+}
+
+
+@media (max-width:600px) {
+    .navlinks a {
+        display: none;
+    }
+    .container2{
+        flex-direction: column;
+    }
+    
+}
+
+
+</style>
+
+
+
+</head>
+<body>
+    <nav class="container">
+      <div class="logo">MyBrand</div>  
+      <ul class="navlinks">
+       <li><a href="#">Home</a></li>
+       <li><a href="#">About</a></li>
+       <li><a href="#">Services</a></li>
+       <li><a href="#">Contact</a></li>
+      </ul>
+
+      <button class="btn1">Sign-Up</button>
+    </nav>
+
+     <section class="hero">
+        <div class="hero-content"> 
+        <h1>Welcome to My Landing Page</h1>
+
+<p>Build amazing things with HTML, CSS, and a little creativity!</p>
+<button class="btn2">Get Started</button></div>
+
+    </section> 
+    <section class="container2">
+        <div class="text1">
+            <h3>Fast</h3>
+            <p>Quick loading and smooth animations.</p>
+        </div>
+<div class="text2">
+    <h3>Responsive</h3>
+    <p>Looks great on all devices.</p>
+</div>
+<div class="text3">
+    <h3>Simple</h3>
+    <p>Clean, minimal, and beautiful design.</p>
+</div>
+    </section>
+    <footer>
+        <div class="love"><h4>© 2025 MyBrand. All rights reserved.</h4></div>
+      
+    </footer>
+</body>
+</html>
